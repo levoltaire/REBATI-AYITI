@@ -1,0 +1,11 @@
+{
+  "name": "BATI-HAÏTI",
+  "short_name": "BATI-HAÏTI",
+  "description": "Construire en règle, simplement.",
+  "lang": "fr",
+  "start_url": "/#/tableau-de-bord",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#0b3d91",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
